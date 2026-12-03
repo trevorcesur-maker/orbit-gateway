@@ -2,4 +2,8 @@
 
 ## 2026-12-03
 
+- Accumulated float drift showed up in monthly reports.
+
+## 2026-12-03
+
 - Updated transitive dev dependencies; no runtime change.
